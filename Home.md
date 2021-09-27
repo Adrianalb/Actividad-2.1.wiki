@@ -39,3 +39,12 @@ Imagen 2:
 
 ## Graficas 
 
+Graficando los datos obtenidos se obtuvieron los siguientesresultados para cada imagen y color
+
+Imagen 1:
+
+![](https://github.com/Adrianalb/Actividad-2.1/blob/main/Paisaje/Histogramas.JPG)
+
+Imagen 2:
+
+![](https://github.com/Adrianalb/Actividad-2.1/blob/main/Hongo/Histogramas.JPG)
